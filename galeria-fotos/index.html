@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Fotos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .galeria img {
+            width: 200px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        .galeria img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <h1>Galeria de Fotos</h1>
+    <div class="galeria">
+        <a href="01.jpg" target="_blank"><img src="01.jpg" /></a>
+        <a href="02.jpg" target="_blank"><img src="02.jpg" /></a>
+        <a href="03.jpg" target="_blank"><img src="03.jpg" /></a>
+        <a href="04.jpg" target="_blank"><img src="04.jpg" /></a>
+        <a href="05.jpg" target="_blank"><img src="05.jpg" /></a>
+        <a href="06.jpg" target="_blank"><img src="06.jpg" /></a>
+        <a href="07.jpg" target="_blank"><img src="07.jpg" /></a>
+        <a href="08.jpg" target="_blank"><img src="08.jpg" /></a>
+        <a href="09.jpg" target="_blank"><img src="09.jpg" /></a>
+        <a href="10.jpg" target="_blank"><img src="10.jpg" /></a>
+    </div>
+</body>
+</html>
